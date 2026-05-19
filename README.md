@@ -1,6 +1,6 @@
 - 👋 Hey, I’m @engom
-- 👀 I’m interested in applied mathematics, machine learning, DevOps, NLP, LLM's, GenAI, AI in general.
-- 📫 How to reach me ? [Hit my personal webpage.](https://elhadjingomweb.streamlitapp.com/)
+- 👀 I’m interested in applied mathematics, Machine Learning, DevOps, NLP, Agentic AI, Evaluation, AI in general.
+- 📫 How to reach me ? [Visite Omicron Labs' webpage](https://omicron-ailabs.com)
 
 <!---
 engom/engom is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
